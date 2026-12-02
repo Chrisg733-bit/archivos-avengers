@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto</title>
+    <link rel="icon" type="image/jpeg" href="./img/favicon.jpg" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Contacto</h1>
+    </header>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-pelicula.html">Sobre la película</a></li>
+        <li><a href="reparto.html">Reparto</a></li>
+        <li><a href="produccion-grabacion.html">Producción y grabación</a></li>
+        <li><a href="curiosidades-premios.html">Curiosidades y premios</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section class="contacto">
+        <h2>Dejanos tu mensaje</h2>
+        <p>Completá los cuatro campos. El mensaje debe tener al menos 10 caracteres.</p>
+        <form action="confirmacion.html" method="get">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" autocomplete="given-name" required>
+
+          <label for="apellido">Apellido</label>
+          <input type="text" id="apellido" autocomplete="family-name" required>
+
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" autocomplete="email" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="5" minlength="10" required></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+        <p>Conocé más sobre Avengers: Endgame en el
+          <a href="https://www.marvel.com/">sitio oficial de Marvel</a>.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <h2>ARCHIVOS AVENGERS</h2>
+      <p>Cada héroe tiene su historia y cada historia, un legado.</p>
+      <p>Homenaje al final de una era.</p>
+      <p>© Archivos Avengers 2026 | Proyecto académico - Programación Web</p>
+      <p>Creado por Cristian Gonzalez</p>
+    </footer>
+  </body>
+</html>
