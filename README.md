@@ -3,7 +3,7 @@
 Sitio web dedicado a Avengers: Endgame. Reúne la sinopsis de la película, su reparto, detalles del rodaje, curiosidades y premios. La ambientación toma como punto de partida los fondos espaciales y los tonos violetas que acompañan toda el tiempo en la película.
 
 **Proyecto de Parcial realizado por Cristian Gonzalez**  
-Programación Web I · Segundo parcial · Escuela de Arte Multimedial Da Vinci
+Programación Web I · Segundo parcial · Escuela de Arte Multimedial Da Vinci - Profesor: Romero Facundo Iván
 
 ## Secciones del sitio
 
