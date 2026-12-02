@@ -189,7 +189,8 @@ aside h3 {
 }
 
 .fotos-reparto img:hover {
-    filter: brightness(1.1);
+    filter: brightness(1.5);
+    transform: scale(1.1);  
 }
 
 .boton-inicio {
