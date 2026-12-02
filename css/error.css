@@ -1,0 +1,29 @@
+header .codigo-error {
+    margin: 12px 0;
+    font-size: clamp(64px, 12vw, 112px);
+    line-height: 1;
+}
+
+.pagina-error h2 {
+    animation: parpadeo 1s ease-in-out;
+}
+
+@keyframes parpadeo {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-error h2 {
+        animation: none;
+    }
+}
+
+.pagina-error .boton-inicio {
+    margin-top: 8px;
+}

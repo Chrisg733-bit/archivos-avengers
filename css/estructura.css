@@ -1,0 +1,49 @@
+header {
+  background: linear-gradient(#20183185, #14101da6);
+  text-align: center;
+  padding: 8px;
+  box-sizing: border-box;
+  width: 95%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+nav {
+  background-color: #00000097;
+  padding: 10px;
+  text-transform: uppercase;
+  box-sizing: border-box;
+  width: 95%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;  
+    padding: 20px;
+}
+
+section {
+    background-color: #00000097;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #00000097;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}

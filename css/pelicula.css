@@ -1,0 +1,32 @@
+.pelicula-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.pelicula-grid section {
+    margin-bottom: 0;
+}
+
+.trailer iframe,
+.banda-sonora iframe {
+    width: 100%;
+    max-width: 700px;
+    border: 0;
+}
+
+.trailer iframe {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.banda-sonora a {
+    color: #d5c5ff;
+}
+
+@media (max-width: 700px) {
+    .pelicula-grid {
+        grid-template-columns: 1fr;
+    }
+}
